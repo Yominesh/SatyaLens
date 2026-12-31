@@ -1,0 +1,5 @@
+model,gpu_ms,cpu_ms,size_MB,gpu,cpu
+cnn,3.9,248.0,44.7,Tesla T4,"x86_64, 2 cores"
+cnn_lstm,5.5,180.4,47.9,Tesla T4,"x86_64, 2 cores"
+cnn3d,19.3,1391.5,125.3,Tesla T4,"x86_64, 2 cores"
+motion,18.6,1218.2,125.3,Tesla T4,"x86_64, 2 cores"

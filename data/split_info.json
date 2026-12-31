@@ -1,0 +1,29 @@
+{
+  "hidden_tools": [
+    "hunyuanvideo",
+    "ltxvideo"
+  ],
+  "seed": 42,
+  "plan": {
+    "train": {
+      "real": 1400,
+      "cogvideox": 700,
+      "easyanimate": 700
+    },
+    "val": {
+      "real": 200,
+      "cogvideox": 100,
+      "easyanimate": 100
+    },
+    "test_known": {
+      "real": 200,
+      "cogvideox": 100,
+      "easyanimate": 100
+    },
+    "test_new": {
+      "real": 200,
+      "hunyuanvideo": 100,
+      "ltxvideo": 100
+    }
+  }
+}

@@ -1,0 +1,6 @@
+torch
+torchvision
+gradio>=5,<7
+opencv-python-headless
+matplotlib
+numpy

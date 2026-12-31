@@ -1,0 +1,4 @@
+test,right_before_%,answered_%,right_when_answered_%,real_called_AI_before_%,real_called_AI_now_%
+known,95.8,91.0,98.4,6.0,1.5
+new,91.8,83.8,93.1,6.0,4.0
+crf40,93.6,86.9,96.0,5.5,2.8
