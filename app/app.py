@@ -1,4 +1,5 @@
 import os
+import webbrowser
 
 os.environ['GRADIO_ANALYTICS_ENABLED'] = 'False'    # must be set before importing gradio
 import gradio as gr
@@ -73,4 +74,6 @@ with gr.Blocks(title='SatyaLens', analytics_enabled=False, delete_cache=(600, 60
     button.click(check, video, [answer, timeline, pictures, details])
 
 if __name__ == '__main__':
-    page.launch(inbrowser=True)
+    page.launch(prevent_thread_lock=True)
+    webbrowser.open(page.local_url + '?__theme=light')
+    page.block_thread()
